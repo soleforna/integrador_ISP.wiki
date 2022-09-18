@@ -1,4 +1,6 @@
-**17/09 **- Una vez que se aprobó el proyecto. Nos reunimos para establecer algunas ideas a implementarse en el software a desarrollar. De la reunión surgen las siguientes posibilidades a implementarse:
+**17/09 **
+
+Una vez que se aprobó el proyecto. Nos reunimos para establecer algunas ideas a implementarse en el software a desarrollar. De la reunión surgen las siguientes posibilidades a implementarse:
 
 * Registro de usuarios: Adicionista - camarer@s - clientes
 * Reservas de mesa (cualquier usuario) 
