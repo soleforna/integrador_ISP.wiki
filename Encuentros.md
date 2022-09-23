@@ -13,3 +13,10 @@ Una vez que se aprobó el proyecto. Nos reunimos para establecer algunas ideas a
 * Sistema de calificaciones
 * Sistema de mailing (si el cliente acepta recibir correos con información)
 
+**23/09 **
+
+En el día de hoy nos reunimos para comenzar a completar la documentación solicitada en el SPRINT 0. Comenzamos a completar las especificaciones de acuerdo a las Normas IEEE830.
+Además, definimos las historias de usuario propuestas a lo largo de la semana en el ISSUE.
+Finalmente, comenzamos con el diseño preliminar del mapa del sitio.
+
+
