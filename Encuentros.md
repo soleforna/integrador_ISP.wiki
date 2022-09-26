@@ -12,6 +12,7 @@ Una vez que se aprobó el proyecto. Nos reunimos para establecer algunas ideas a
 * Enviar factura por correo electrónico
 * Sistema de calificaciones
 * Sistema de mailing (si el cliente acepta recibir correos con información)
+* Mostrar pedido por pantalla
 
 **23/09 **
 
