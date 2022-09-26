@@ -20,4 +20,8 @@ En el día de hoy nos reunimos para comenzar a completar la documentación solic
 Además, definimos las historias de usuario propuestas a lo largo de la semana en el ISSUE.
 Finalmente, comenzamos con el diseño preliminar del mapa del sitio.
 
+**26/06
+
+En el día de hoy nos reunimos para realizar lo del mapa del sitio, utilizamos la pagina de miro y diseñamos todo el mapa de sitio. 
+
 
