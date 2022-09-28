@@ -26,6 +26,6 @@ En el día de hoy nos reunimos para realizar lo del mapa del sitio, utilizamos l
 
 **27/06**
 
-En el día de hoy nos reunimos para terminar de completar el documento IEEE830 en donde definimos los alcances del sistema y realizamos el resumen de las secciones.
+En el día de hoy nos reunimos para terminar de completar el documento IEEE830 en donde definimos los alcances del sistema,las restricciones y realizamos el resumen de las secciones.
 
 
