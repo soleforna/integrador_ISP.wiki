@@ -20,8 +20,12 @@ En el día de hoy nos reunimos para comenzar a completar la documentación solic
 Además, definimos las historias de usuario propuestas a lo largo de la semana en el ISSUE.
 Finalmente, comenzamos con el diseño preliminar del mapa del sitio.
 
-**26/09
+**26/09**
 
-En el día de hoy nos reunimos para realizar lo del mapa del sitio, utilizamos la pagina de miro y diseñamos todo el mapa de sitio. 
+En el día de hoy nos reunimos para realizar lo del mapa del sitio, utilizamos la pagina de miro y diseñamos todo el mapa de sitio y también comenzamos con el diseño del modelo relacional utilizando el draw.io en google drive que permite hacer diagramas uml.
+
+**27/06**
+
+En el día de hoy nos reunimos para terminar de completar el documento IEEE830 en donde definimos los alcances del sistema y realizamos el resumen de las secciones.
 
 
