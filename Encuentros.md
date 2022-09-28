@@ -24,7 +24,7 @@ Finalmente, comenzamos con el diseño preliminar del mapa del sitio.
 
 En el día de hoy nos reunimos para realizar lo del mapa del sitio, utilizamos la pagina de miro y diseñamos todo el mapa de sitio y también comenzamos con el diseño del modelo relacional utilizando el draw.io en google drive que permite hacer diagramas uml.
 
-**27/06**
+**27/09**
 
 En el día de hoy nos reunimos para terminar de completar el documento IEEE830 en donde definimos los alcances del sistema,las restricciones y realizamos el resumen de las secciones.
 
