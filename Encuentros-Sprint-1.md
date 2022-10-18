@@ -7,4 +7,12 @@ Nos reuniremos el día 12/10 para compartir avances y dificultades. El deadline 
 
 ## 11/10
 
-Nos reunimos para compartir avances dificultades trabas y ayudar los que quedamos libres.
+Nos reunimos para compartir avances dificultades y ayudar a los que quedaron sin tareas asignadas.
+
+## 15/10
+
+Durante todo el día nos fuimos reuniendo de a pares para realizar el maquetado de las distintas diseños.
+
+## 17/10
+
+Luego de la clase en vivo nos reunimos para realizar el script de la BD y completar algunas cuestiones por ajustes realizados en el Sprint 
