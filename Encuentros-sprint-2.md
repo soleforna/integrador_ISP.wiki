@@ -31,7 +31,28 @@ Se acuerda revisar y mejorar el código correspondiente al frontend para estiliz
 ### 27 Octubre.
 Se designa los miembros que se encargarán de desarrollar el sitio wordpress.
 Se comienza a desarrollar el  entorno virtual para trabajar con django y la base de datos. 
-Se prueba el entorno asi como el funcionamiento. 
+Se prueba el entorno así como el funcionamiento. 
 Se revisan los cambios desarrollados en el frontend. 
+
+
+
+### 7 Noviembre.
+Reunión enfocada en la resolución de conflictos surgidos con la temática de los modelos de Caso de Uso de cada modularización (CRUD). 
+
+
+
+### 11 Noviembre.
+Reunión destinada a seleccionar y alquilar el hosting que usaremos para hospedar la pagina web desarrollada con la tecnología Wordpress.
+(https://rktcomanda.online/home/)
+
+
+
+
+
+
+
+***
+Hemos establecido una modalidad de trabajo por la cual todos los días a las 20 hs celebramos reuniones diarias de una duración entre 15 y 25 minutos. 
+Se ha previsto éste horario ya que es el único momento del momento del día en el que todos podíamos reunirnos.
 
    
