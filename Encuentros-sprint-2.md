@@ -54,5 +54,8 @@ Reunión destinada a seleccionar y alquilar el hosting que usaremos para hospeda
 ***
 Hemos establecido una modalidad de trabajo por la cual todos los días a las 20 hs celebramos reuniones diarias de una duración entre 15 y 25 minutos. 
 Se ha previsto éste horario ya que es el único momento del momento del día en el que todos podíamos reunirnos.
+Esto puede verse reflejado en el canal de la red social Discord, lugar que usábamos como medio de reunión. En el chat del mismo puede verse reflejado numerosos aportes de éstas reuniones. 
+Link: https://discord.gg/jcdhPX9r
+Canal de voz usado: "Proyecto ISPC"
 
    
